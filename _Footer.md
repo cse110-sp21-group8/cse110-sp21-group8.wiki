@@ -1,1 +1,1 @@
-![Lala](https://raw.githubusercontent.com/cse110-sp21-group8/cse110-sp21-group8/wiki/CI_CD_demo.mp4)
+![Click here to download the demo video](https://raw.githubusercontent.com/cse110-sp21-group8/cse110-sp21-group8/wiki/CI_CD_demo.mp4)
