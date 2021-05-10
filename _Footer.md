@@ -1,3 +1,1 @@
-<video style="display:block; width:100%; height:auto;" autoplay loop controls>å
-  <source src="./CI_CD_workflow.mp4" type="video/mp4">
-</video>
+![Lala](https://github.com/cse110-sp21-group8/cse110-sp21-group8/wiki/CI_CD_demo.mp4)
