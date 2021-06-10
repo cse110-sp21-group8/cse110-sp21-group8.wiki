@@ -11,7 +11,7 @@ Think Future. Think Fast. Think Flat.
 
 ### Team Roster:
 [Bruce Haidrey](https://github.com/brucehaidrey24)<br>
-<img src="images/Bruce.jpg" width="300" height="400" /><br>
+<img src="images/Bruce.JPG" width="300" height="400" /><br>
 Bruce is an inquisitive Mathematics-Computer Science major in his 4th year at Sixth College. He's determined to learn everything there is to know about Software Engineering. Some of Bruce's hobbies include basketball (go Lakers!) and loves to be around nature so he goes on hikes frequently.
 
 [Navika Budhraja](https://github.com/nbudhraj)<br>
