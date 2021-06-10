@@ -1,3 +1,3 @@
 ## CI/CD Diagram
 
-![CI/CD flow](./CI_CD_diagram.png)
+![CI/CD flow](./images/CI_CD_diagram.png)
