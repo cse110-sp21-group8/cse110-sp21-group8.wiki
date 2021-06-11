@@ -1,5 +1,8 @@
 ## Status Page
 
+### Pipeline Diagram
+<img src="images/CI_CD_diagram.png"/><br>
+
 **What works for our CI/CD pipeline (Final Phase):**
 
 - Jest:
@@ -28,3 +31,8 @@ We use this Github Kanban board as our backlog to keep track tasks that our team
 At the end, we started using both the projects board and Github issues so that we can assign certain issues to specific people and have them resolve it themselves. This made it much easier to keep track of who is doing what. However, we still used the projects board because moving tasks to different levels of progress made it easier to see what's currently being worked on, not just who has to do what. Also, the project allowed for tasks to be automatically converted to Issues so it was no problem bringing Github Issues in.
 
 **Deployment goes here**
+
+### Build and Deployment Example
+
+
+[![IMAGE_ALT](https://img.youtube.com/vi/wMUTQG3ug1Y/0.jpg)](https://www.youtube.com/watch?v=wMUTQG3ug1Y)

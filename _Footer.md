@@ -1,1 +1,1 @@
-Link to download CI/CD flow demo video: https://github.com/cse110-sp21-group8/cse110-sp21-group8/wiki/CI_CD_demo.mp4
+[Team Page](https://github.com/cse110-sp21-group8/cse110-sp21-group8/wiki/Team-Page)

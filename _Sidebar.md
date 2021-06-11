@@ -1,3 +1,1 @@
-## CI/CD Diagram
-
-![CI/CD flow](./images/CI_CD_diagram.png)
+<img src="images/Logo.png" width="300" height="300" /><br>
