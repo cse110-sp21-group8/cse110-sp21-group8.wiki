@@ -1,1 +1,1 @@
-[JSDocs](http://htmlpreview.github.io/?https://github.com/cse110-sp21-group8/cse110-sp21-group8/blob/docs/docs/index.html)
+[Click to go to our JSDocs](https://cse110-sp21-group8.github.io/cse110-sp21-group8/docs/index.html)
