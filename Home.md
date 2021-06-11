@@ -1,5 +1,4 @@
 # **Team 8: Engineer's for Flat Earthers**
-<img src="images/Logo.png" width="300" height="300" /><br>
 
 ## About Us
 Representing the 8th team from UCSD's CSE 110, we are the **Engineers for Flat Earthers**. As hardworking students the exams, mountains of schoolwork, and liveliness of our university social lives have overwhelmed even the best of us. Therefore, we as a group created a bullet journal based CRUD app to help a user keep track of their daily life and arrange their future. All in an organised fashion.

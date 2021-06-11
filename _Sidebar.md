@@ -1,1 +1,1 @@
-<img src="images/Logo.png" width="300" height="300" /><br>
+<img src="images/Logo.png" width="300" height="350" /><br>
